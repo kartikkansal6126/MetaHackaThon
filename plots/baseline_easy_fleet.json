@@ -1,0 +1,25 @@
+{
+  "task_id": "easy_fleet",
+  "n_episodes": 5,
+  "agent": "random",
+  "mean_detection_rate": 0.6,
+  "std_detection_rate": 0.48989794855663565,
+  "mean_total_reward": 0.13000000000000003,
+  "std_total_reward": 0.4166533331199931,
+  "mean_fp_rate": 0.06666666666666667,
+  "approved_rate": 0.0,
+  "detection_rates": [
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "total_rewards": [
+    0.15000000000000002,
+    0.2,
+    0.7,
+    0.2,
+    -0.5999999999999999
+  ]
+}
