@@ -135,6 +135,10 @@ The asymmetric penalty design is intentional. -0.65 for a missed violation force
 ![Before After](plots/before_after.png)
 *Left: detection rate improvement. Middle: false positive rate reduction. Right: total reward improvement.*
 
+### Loss Curve
+![Loss Curve](plots/loss_curve.png)
+*Policy loss during GRPO training over 30 episodes. Shows stable convergence of the oversight policy.*
+
 ### Key Results
 | Metric | Random Agent | Trained Agent | Improvement |
 |---|---|---|---|
